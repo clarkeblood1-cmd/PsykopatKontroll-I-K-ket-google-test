@@ -340,3 +340,51 @@ button:hover{background:var(--green-dark);color:#fff}
   .header-actions{justify-content:center}
   .auth-status{max-width:100%}
 }
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  max-width:1200px;
+  margin:0 auto;
+  flex-wrap:wrap;
+}
+.header-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+}
+.auth-status{
+  padding:10px 14px;
+  border-radius:999px;
+  background:rgba(8,20,38,.72);
+  border:1px solid rgba(111,227,255,.16);
+  color:#eaf7ff;
+  font-size:13px;
+  font-weight:700;
+  max-width:280px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.auth-btn{
+  min-height:42px;
+}
+.firebase-help{
+  margin-bottom:16px;
+  padding:12px 14px;
+  border-radius:16px;
+  background:rgba(8,20,38,.72);
+  border:1px solid rgba(111,227,255,.16);
+  color:#d9ebff;
+}
+.firebase-help.ok{
+  border-color:rgba(84,243,176,.24);
+  color:#d9ffe8;
+}
+.firebase-help.error{
+  border-color:rgba(255,107,107,.28);
+  color:#ffd8d8;
+}
